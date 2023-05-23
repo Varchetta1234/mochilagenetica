@@ -130,7 +130,6 @@ public class Poblacion
 			ret += individuo.fitness();
 		
 		return ret / _individuos.size();
-		//return _individuos.stream().mapToDouble(Individuo::fitness).average().getAsDouble();
 	}
 
 	// Ordenamos de mayor a menor fitness
