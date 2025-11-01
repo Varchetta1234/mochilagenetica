@@ -14,10 +14,10 @@ public class MainClass
 		Instancia instancia = aleatoria(200);
 		Poblacion poblacion = new Poblacion(instancia);
 		Observador observador = new ObservadorPorConsola(poblacion);
-		//Observador observadorVisual = new ObservadorVisual(poblacion);
+		Observador observadorVisual = new ObservadorVisual(poblacion);
 
 		poblacion.registrarObservador(observador);
-		//poblacion.registrarObservador(observadorVisual);
+		poblacion.registrarObservador(observadorVisual);
 		poblacion.simular();
 	}
 

@@ -34,7 +34,7 @@ public class ObservadorVisual implements Observador
 	{
 		frame = new JFrame();
 		frame.setBounds(100, 100, 640, 480);
-		frame.setTitle("Algoritmo Genético. La mochila.");
+		frame.setTitle("Algoritmo GenÃ©tico. La mochila.");
 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		frame.getContentPane().setLayout(null);
 		frame.setVisible(true);
@@ -47,8 +47,8 @@ public class ObservadorVisual implements Observador
 		crearSerie();
 		// Creamos un JFreeChart y un ChartPanel que lo contiene, y agregamos el
 		// ChartPanel al frame
-		// vamos a usar un gráfico XY y le pedimos a ChartFactory el tipo de gráfico
-		chart = ChartFactory.createXYLineChart("Población", "Iteración",
+		// vamos a usar un grï¿½fico XY y le pedimos a ChartFactory el tipo de grï¿½fico
+		chart = ChartFactory.createXYLineChart("PoblaciÃ³n", "IteraciÃ³n",
 				"Fitness", dataSet, PlotOrientation.VERTICAL, true, false,
 				false);
 
