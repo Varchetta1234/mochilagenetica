@@ -9,7 +9,7 @@ public class Poblacion
 	private Instancia _instancia;
 	
 	// Parametros de la poblacion
-	private int _tamaño = 1000;
+	private int _tamanio = 1000;
 	private int _mutadosPorIteracion = 100;
 	private int _combinacionesPorIteracion = 200;
 	private int _eliminadosPorIteracion = 600;
@@ -38,7 +38,7 @@ public class Poblacion
 		_observadores.add(observador);
 	}
 
-	// Ejecuta la simulación
+	// Ejecuta la simulaciï¿½n
 	public Individuo simular()
 	{
 		_iteracion = 0;
@@ -57,13 +57,13 @@ public class Poblacion
 		return mejorIndividuo();		
 	}
 
-	// Pasos de cada iteracion de la simulación
+	// Pasos de cada iteracion de la simulaciï¿½n
 	private void generarAleatoriamente()
 	{
 		Individuo.setGenerador(_generador);
-		_individuos = new ArrayList<Individuo>(2*_tamaño);
+		_individuos = new ArrayList<Individuo>(2*_tamanio);
 		
-		for(int i=0; i<_tamaño; ++i)
+		for(int i=0; i<_tamanio; ++i)
 			_individuos.add( Individuo.aleatorio(_instancia) );
 	}
 	
@@ -101,11 +101,11 @@ public class Poblacion
 	}
 	private void completarConAleatorios()
 	{
-		while( _individuos.size() < _tamaño )
+		while( _individuos.size() < _tamanio )
 			_individuos.add( Individuo.aleatorio(_instancia) );
 	}
 
-	// Notificación a los observadores
+	// Notificaciï¿½n a los observadores
 	private void notificarObservadores()
 	{
 		for(Observador observador: _observadores)
