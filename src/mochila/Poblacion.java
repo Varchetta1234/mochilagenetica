@@ -10,10 +10,10 @@ public class Poblacion
 	
 	// Parametros de la poblacion
 	private int _tamanio = 1000;
-	private int _mutadosPorIteracion = 100;
-	private int _combinacionesPorIteracion = 200;
-	private int _eliminadosPorIteracion = 600;
-	private int _maxIteraciones = 1000;
+	private int _mutadosPorIteracion = 100;      //10%
+	private int _combinacionesPorIteracion = 200;//20%-- 1400
+	private int _eliminadosPorIteracion = 600;   //1400-600=800 y 200 se generan aleatoriamente
+	private int _maxIteraciones = 1000;			 //unico criterio de parada
 	
 	//Estadisticas
 	private int _iteracion;
