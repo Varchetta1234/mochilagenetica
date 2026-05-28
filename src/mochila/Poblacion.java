@@ -8,12 +8,13 @@ public class Poblacion
 	private ArrayList<Individuo> _individuos;
 	private Instancia _instancia;
 	
-	// Parametros de la poblacion
-	private int _tamanio = 1000;
-	private int _mutadosPorIteracion = 100;      //10%
-	private int _combinacionesPorIteracion = 200;//20%-- 1400
-	private int _eliminadosPorIteracion = 600;   //1400-600=800 y 200 se generan aleatoriamente
-	private int _maxIteraciones = 1000;			 //unico criterio de parada
+	// Parametros de la poblacion, 319 al parecer es optima (ver)
+	private int c = 5;
+	private int _tamanio = 1000*c;
+	private int _mutadosPorIteracion = 100*c;      //10%
+	private int _combinacionesPorIteracion = 200*c;//20%-- 1400
+	private int _eliminadosPorIteracion = 600*c;   //
+	private int _maxIteraciones = 2000;			 //unico criterio de parada
 	
 	//Estadisticas
 	private int _iteracion;
