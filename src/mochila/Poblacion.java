@@ -8,7 +8,7 @@ public class Poblacion
 	private ArrayList<Individuo> _individuos;
 	private Instancia _instancia;
 	
-	// Parametros de la poblacion, 319 al parecer es optima (ver)
+	// Parametros de la poblacion, 319 al parecer es el beneficio optima (ver)
 	private int c = 5;
 	private int _tamanio = 1000*c;
 	private int _mutadosPorIteracion = 100*c;      //10%
